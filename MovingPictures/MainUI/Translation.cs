@@ -396,6 +396,7 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
 
         // W
         public static string WatchedCount = "Watched Count";
+        public static string WatchedHistory = "Watched history";
         public static string Wednesday = "Wednesday";
         public static string Writer = "Writer";
         public static string Writers = "Writers";
