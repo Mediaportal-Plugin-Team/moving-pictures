@@ -1173,7 +1173,7 @@ namespace MediaPortal.Plugins.MovingPictures.MainUI {
             GUIListItem layoutItem = new GUIListItem(Translation.ChangeLayout + " ...");
             GUIListItem importerItem = new GUIListItem(String.Format(Translation.ImporterPending, MovingPicturesCore.Importer.MatchesNeedingInput.Count) + " ...");
             GUIListItem movieDetailsItem = new GUIListItem(Translation.ViewMovieDetails + " ...");
-            GUIListItem watchedHistoryItem = new GUIListItem(Translation.WatchedHistory);
+            GUIListItem watchedHistoryItem = new GUIListItem(Translation.WatchedHistory + " ...");
 
             int currID = 1;
 
